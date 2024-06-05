@@ -6,5 +6,6 @@
     }
   },
   "run_cargo": false,
+  "extra_cfg": ["prefixed"],
   "tests": false
 }
