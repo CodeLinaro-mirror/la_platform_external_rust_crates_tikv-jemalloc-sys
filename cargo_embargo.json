@@ -1,0 +1,10 @@
+{
+  "package": {
+    "tikv-jemalloc-sys": {
+      "patch": "patches/Android.bp.patch",
+      "device_supported": false
+    }
+  },
+  "run_cargo": false,
+  "tests": false
+}
