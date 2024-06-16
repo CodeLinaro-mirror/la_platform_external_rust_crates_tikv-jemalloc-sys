@@ -12,12 +12,13 @@ rust_library_host {
     crate_name: "tikv_jemalloc_sys",
     cargo_env_compat: true,
     cargo_pkg_version: "0.5.4+5.3.0-patched",
-    srcs: ["src/lib.rs"],
-    static_libs: ["libjemalloc5"],
+    crate_root: "src/lib.rs",
+    static_libs: ["libjemalloc5_je_prefixed"],
     edition: "2018",
     features: [
         "background_threads_runtime_support",
         "default",
     ],
+    cfgs: ["prefixed"],
     rustlibs: ["liblibc"],
 }
